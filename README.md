@@ -15,6 +15,7 @@
 <!--projects-->
 <a href="https://github.com/dijitalayi/dijiaomarket"><picture><source media="(max-width: 600px)" srcset="./assets/row-dijiaomarket-m.svg" /><img src="./assets/row-dijiaomarket.svg" width="100%" alt="Dijiao Market: Albion Black Market flip finder" /></picture></a>
 <a href="https://github.com/dijitalayi/gw2assistance-2"><picture><source media="(max-width: 600px)" srcset="./assets/row-gw2assistance-2-m.svg" /><img src="./assets/row-gw2assistance-2.svg" width="100%" alt="GW2 Assistance: Guild Wars 2 companion dashboard" /></picture></a>
+<a href="https://github.com/dijitalayi/dijitalayi"><picture><source media="(max-width: 600px)" srcset="./assets/row-dijitalayi-m.svg" /><img src="./assets/row-dijitalayi.svg" width="100%" alt="Readme Template: Animation readme template" /></picture></a>
 <!--/projects-->
 
 <br/>
