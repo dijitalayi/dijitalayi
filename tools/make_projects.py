@@ -5,6 +5,7 @@ from xml.sax.saxutils import escape
 PROJECTS = [
     ("dijiaomarket", "Dijiao Market", "Albion Black Market flip finder", "Next.js"),
     ("gw2assistance-2", "GW2 Assistance", "Guild Wars 2 companion dashboard", "TypeScript"),
+    ("dijitalayi", "Readme Template", "Animation readme template", "Template"),
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
